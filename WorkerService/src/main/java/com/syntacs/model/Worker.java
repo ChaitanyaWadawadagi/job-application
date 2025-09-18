@@ -1,17 +1,20 @@
 package com.syntacs.model;
-
-import com.yourcompany.yourapp.enums.NfcCardStatus;
-import com.yourcompany.yourapp.enums.RegistrationSource;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.*;
+import lombok.Data;
+
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
+
+import com.syntacs.util.NfcCardStatus;
+import com.syntacs.util.RegistrationSource;
+
 import java.sql.Timestamp;
 import java.time.LocalDate;
 import java.time.Period;
 import java.util.HashSet;
 import java.util.Set;
-
+@Data
 @Entity
 @Table(name = "workers")
 public class Worker {

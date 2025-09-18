@@ -1,9 +1,12 @@
-package com.jobatm.worker.dto;
+package com.syntacs.dto;
 
 import lombok.Data;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
+
+import com.syntacs.util.NfcCardStatus;
+import com.syntacs.util.RegistrationSource;
 
 @Data
 public class WorkerDTO {
@@ -13,7 +16,7 @@ public class WorkerDTO {
     private String workerEmail;
     private String workerPhone;
     private String nfcCardId;
-    private String nfcCardStatus;
+    private NfcCardStatus nfcCardStatus;
     private String aadhaarNumber;
     private String panNumber;
     private Boolean isVerified;
@@ -26,7 +29,7 @@ public class WorkerDTO {
     private Double maxWageRange;
     private Double jobAcceptanceRate;
     private Double jobCompletionRate;
-    private String registrationSource;
+    private RegistrationSource registrationSource;
     private Long kioskCentreId;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
@@ -34,4 +37,8 @@ public class WorkerDTO {
     // Nested DTOs
     private List<WorkerSkillDTO> skills;
     private List<WorkerDocumentDTO> documents;
+    public String getWorkerPasswordHash() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'getWorkerPasswordHash'");
+    }
 }

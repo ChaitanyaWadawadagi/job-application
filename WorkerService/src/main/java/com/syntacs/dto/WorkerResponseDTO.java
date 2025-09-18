@@ -1,9 +1,8 @@
-package com.syntacs.jobatm.WorkerService.dto;
-
-import com.yourcompany.yourapp.enums.NfcCardStatus;
-import com.yourcompany.yourapp.enums.RegistrationSource;
-
+package com.syntacs.dto;
 import java.time.LocalDate;
+
+import com.syntacs.util.NfcCardStatus;
+import com.syntacs.util.RegistrationSource;
 
 public class WorkerResponseDTO {
 

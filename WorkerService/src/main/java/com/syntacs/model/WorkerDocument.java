@@ -1,10 +1,13 @@
 package com.syntacs.model;
 
-import com.yourcompany.yourapp.enums.DocumentVerificationStatus;
+
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import org.hibernate.annotations.CreationTimestamp;
+
+import com.syntacs.util.DocumentVerificationStatus;
+
 import java.sql.Timestamp;
 
 @Entity

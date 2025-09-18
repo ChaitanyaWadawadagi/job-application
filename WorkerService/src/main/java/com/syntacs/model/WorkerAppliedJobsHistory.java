@@ -1,10 +1,15 @@
 package com.syntacs.model;
 
-import com.yourcompany.yourapp.enums.ApplicationStatus;
+
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
+
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
+
+import com.syntacs.util.ApplicationStatus;
+
 import java.sql.Timestamp;
 
 @Entity

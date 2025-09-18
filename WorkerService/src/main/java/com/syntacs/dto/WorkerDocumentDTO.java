@@ -1,4 +1,4 @@
-package com.jobatm.worker.dto;
+package com.syntacs.dto;
 
 import lombok.Data;
 import java.time.LocalDateTime;

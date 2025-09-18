@@ -1,13 +1,17 @@
 package com.syntacs.model;
 
-import com.yourcompany.yourapp.enums.CompletionStatus;
-import com.yourcompany.yourapp.enums.AttendanceStatus;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
+import lombok.Data;
+
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
-import java.sql.Timestamp;
 
+import com.syntacs.util.CompletionStatus;
+
+import java.sql.Timestamp;
+@Data
 @Entity
 @Table(name = "worker_assigned_jobs_history")
 public class WorkerAssignedJobsHistory {
@@ -38,8 +42,6 @@ public class WorkerAssignedJobsHistory {
 
     private Double wagePaid;
 
-    @Enumerated(EnumType.STRING)
-    private AttendanceStatus attendanceStatus;
 
     @CreationTimestamp
     private Timestamp createdAt;

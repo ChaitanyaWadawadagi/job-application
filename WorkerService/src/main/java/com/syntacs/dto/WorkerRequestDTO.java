@@ -1,8 +1,8 @@
-package com.syntacs.jobatm.WorkerService.dto;
-
-import com.yourcompany.yourapp.enums.RegistrationSource;
+package com.syntacs.dto;
 import jakarta.validation.constraints.*;
 import java.time.LocalDate;
+
+import com.syntacs.util.RegistrationSource;
 
 public class WorkerRequestDTO {
 
